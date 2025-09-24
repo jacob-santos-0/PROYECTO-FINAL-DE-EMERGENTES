@@ -1,0 +1,203 @@
+/* Contenedor principal */
+.productos-container {
+  padding: 40px;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to right, #f3f4f6, #ffffff);
+  min-height: 100vh;
+  text-align: center;
+}
+
+.titulo-productos {
+  font-size: 36px;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+  position: relative;
+}
+
+.titulo-productos::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #3498db;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Lista de productos */
+.productos-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  animation: fadeIn 1.2s ease-out;
+}
+
+/* Tarjetas de producto */
+.producto-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.producto-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen del producto */
+.producto-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 1px solid #e0e0e0;
+  transition: transform 0.3s ease;
+}
+
+.producto-card:hover .producto-img {
+  transform: scale(1.1);
+}
+
+/* Información del producto */
+.producto-info {
+  padding: 20px;
+  flex-grow: 1;
+  text-align: left;
+  position: relative;
+}
+
+.producto-nombre {
+  font-size: 20px;
+  color: #34495e;
+  margin-bottom: 10px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.producto-precio {
+  font-size: 22px;
+  color: #27ae60;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.producto-caracteristicas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.producto-caracteristicas li {
+  font-size: 15px;
+  color: #7f8c8d;
+  margin-bottom: 8px;
+}
+
+.producto-caracteristicas li strong {
+  color: #34495e;
+}
+
+/* Botón del producto */
+.producto-btn-container {
+  text-align: center;
+  padding: 15px 0;
+}
+
+.producto-btn {
+  background: linear-gradient(to right, #3498db, #2980b9);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.2);
+}
+
+.producto-btn:hover {
+  background: linear-gradient(to right, #2980b9, #1c638e);
+  transform: translateY(-5px);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Loading y Error */
+.loading-container, .error-container {
+  text-align: center;
+  padding: 50px;
+}
+
+.loading {
+  font-size: 24px;
+  color: #34495e;
+  font-weight: bold;
+  animation: blink 1s infinite;
+}
+
+.error {
+  font-size: 20px;
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Tarjetas Responsivas */
+@media screen and (max-width: 768px) {
+  .productos-list {
+    gap: 20px;
+  }
+
+  .producto-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/* Footer interactivo */
+.producto-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.05);
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.producto-card:hover::before {
+  opacity: 1;
+}
+

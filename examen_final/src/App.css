@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  flex-basis: 20%;
+}
+
+main {
+  flex-basis: 80%;
+}
+
+footer {
+  margin-top: auto;
+}

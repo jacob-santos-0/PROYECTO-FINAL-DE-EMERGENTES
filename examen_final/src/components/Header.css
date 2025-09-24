@@ -1,0 +1,259 @@
+/* Reset de márgenes y padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif; /* Fuente predeterminada */
+}
+
+/* Fondo del header con estilo centralizado */
+.header {
+  position: relative;
+  color: white;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Sombra */
+  z-index: 1;
+  transition: background-size 0.5s ease, background-position 0.5s ease;
+}
+
+/* Contenedor del contenido del header */
+.header-content {
+  display: flex;
+  flex-direction: column; /* Centrado vertical */
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+}
+
+/* Título grande y en mayúsculas */
+.header h1 {
+  font-size: 5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: white;
+  text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.8); /* Sombra para hacer más legible el texto */
+  margin-bottom: 30px; /* Espacio debajo del título */
+  transition: all 0.3s ease;
+}
+
+/* Navbar: estilo de navegación */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 10px 0;
+  margin-top: 30px;
+  z-index: 2;
+}
+
+/* Enlaces de la barra de navegación */
+.nav-links-container {
+  display: flex;
+  justify-content: center;
+}
+
+.nav-links {
+  list-style-type: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 10px 25px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Efecto hover en los enlaces */
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: #ff7f50;
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(255, 127, 80, 0.6);
+}
+
+.nav-link::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #6b5751;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover::before {
+  transform: scaleX(1);
+}
+
+/* Menú hamburguesa */
+.burger {
+  display: none;
+  cursor: pointer;
+}
+
+.burger div {
+  width: 30px;
+  height: 4px;
+  background-color: white;
+  margin: 6px 0;
+  transition: all 0.3s ease;
+}
+
+/* Transición de la hamburguesa al abrir */
+.burger.active div:nth-child(1) {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.burger.active div:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.active div:nth-child(3) {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
+/* Estilo de los enlaces del menú hamburguesa */
+.nav-links.active {
+  display: block;
+  position: absolute;
+  top: 60px;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.nav-link {
+  display: block;
+  padding: 20px;
+  font-size: 2rem;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+.nav-link:hover {
+  background-color: #110a07;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Media queries para dispositivos móviles */
+@media (max-width: 768px) {
+  .navbar {
+    display: none;
+    width: 100%;
+  }
+
+  .burger {
+    display: block;
+    cursor: pointer;
+    z-index: 3;
+  }
+
+  .nav-links.active {
+    display: block;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 15px;
+    font-size: 1.5rem;
+  }
+
+  .burger.active + .nav-links {
+    display: block;
+  }
+}
+
+/* Efecto en la imagen de fondo */
+.header:hover {
+  background-size: 110%;
+  background-position: right center;
+}
+
+/* Efecto de desvanecimiento en los enlaces al hacer hover */
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #1b1a1a;
+  transform: translateY(-3px);
+}
+
+/* Fondo adicional en la imagen de fondo */
+.header {
+  transition: all 0.3s ease;
+}
+
+/* Estilo de la fuente en los enlaces */
+.nav-link {
+  font-family: 'Lora', serif; /* Fuente elegante para los enlaces */
+  font-weight: bold;
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 12px 30px;
+  border-radius: 6px;
+  transition: all 0.4s ease-in-out;
+  position: relative;
+}
+/* Efecto hover en los enlaces */
+.nav-link:hover {
+  background-color: rgba(0, 0, 0, 0.3); /* Color de fondo en hover negro */
+  color: white; /* Cambia el texto a blanco */
+  transform: scale(1.1); /* Efecto de aumento en el tamaño */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6); /* Sombra más fuerte en negro */
+}
+
+/* Agregar un borde con transición en hover */
+.nav-link {
+  border: 2px solid transparent;
+  transition: all 0.4s ease;
+}
+
+.nav-link:hover {
+  border: 2px solid #000000; /* Borde negro en hover */
+}
+
+/* Efectos de desplazamiento suave en la imagen */
+.header {
+  animation: backgroundAnimation 20s linear infinite;
+}
+
+@keyframes backgroundAnimation {
+  0% {
+    background-position: left top;
+  }
+  50% {
+    background-position: right top;
+  }
+  100% {
+    background-position: left top;
+  }
+}

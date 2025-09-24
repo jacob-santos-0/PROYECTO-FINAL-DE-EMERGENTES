@@ -1,0 +1,112 @@
+/* Contenedor general */
+.inicio-container {
+  font-family: Arial, sans-serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Estilo del encabezado (header) */
+.inicio-header {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.inicio-header-content {
+  z-index: 1;
+  text-align: center;
+}
+
+.inicio-title {
+  font-size: 3.5em;
+  margin: 0;
+  font-weight: bold;
+  color: #f1c40f;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.inicio-tagline {
+  font-size: 1.5em;
+  margin-top: 15px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Sección Acerca de Nosotros */
+.inicio-about {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f4f4f4;
+}
+
+.inicio-about h2 {
+  font-size: 2.8em;
+  color: #333;
+}
+
+.inicio-about p {
+  font-size: 1.2em;
+  line-height: 1.8;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+.inicio-about-image {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  margin-top: 30px;
+}
+
+/* Estilo para la sección de Valores */
+.inicio-values {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.inicio-values h2 {
+  font-size: 2.8em;
+  color: #333;
+}
+
+.inicio-values p {
+  font-size: 1.2em;
+  line-height: 1.8;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+.inicio-values-image {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  margin-top: 30px;
+}
+
+/* Estilo de la sección Visión */
+.inicio-vision {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+.inicio-vision h2 {
+  font-size: 2.8em;
+  color: #333;
+}
+
+.inicio-vision p {
+  font-size: 1.2em;
+  line-height: 1.8;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 20px;
+}
